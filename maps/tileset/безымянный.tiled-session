@@ -1,0 +1,95 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "level1.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "file.lastUsedOpenFilter": "Все файлы (*)",
+    "fileStates": {
+        "crystals.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 3
+        },
+        "level1.tmx": {
+            "scale": 1.5267857142857142,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 285.5672514619883,
+                "y": 279.6725146198831
+            }
+        },
+        "level2.tmx": {
+            "scale": 1.669921875,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 277.85730994152044,
+                "y": 334.74619883040936
+            }
+        },
+        "level3.tmx": {
+            "scale": 1,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 709,
+                "y": 760
+            }
+        },
+        "nature-paltformer-tileset-16x16.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 3
+        },
+        "platformer.tmx": {
+            "scale": 1.5267857142857142,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 280.00000000000006,
+                "y": 279.6725146198831
+            }
+        },
+        "portal.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "безымянный.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 291,
+                "y": 289.99999999999994
+            }
+        }
+    },
+    "last.imagePath": "D:/PythonProject3/sprites",
+    "map.height": 64,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 64,
+    "openFiles": [
+        "nature-paltformer-tileset-16x16.tsx",
+        "crystals.tsx",
+        "level1.tmx",
+        "portal.tsx",
+        "level2.tmx",
+        "level3.tmx"
+    ],
+    "project": "безымянный.tiled-project",
+    "recentFiles": [
+        "nature-paltformer-tileset-16x16.tsx",
+        "crystals.tsx",
+        "level3.tmx",
+        "level2.tmx",
+        "portal.tsx",
+        "level1.tmx",
+        "platformer.tmx",
+        "безымянный.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 192,
+        "width": 512
+    }
+}

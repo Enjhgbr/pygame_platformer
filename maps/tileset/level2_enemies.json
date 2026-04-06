@@ -1,0 +1,20 @@
+{
+  "enemies": [
+    {
+      "name": "Retro",
+      "start_pos": [18, 33],
+      "final_pos": [21, 33]
+    },
+
+    {
+      "name": "Fire",
+      "start_pos": [4, 26],
+      "final_pos": [7, 26]
+    }
+
+
+
+  ]
+
+
+}
